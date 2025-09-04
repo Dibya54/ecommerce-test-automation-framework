@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite parallel="tests" name="MySuite">
+    <listeners>
+        <listener class-name="org.dibyajyoti.TestComponents.ListerForReports"/>
+    </listeners>
+    <test thread-count="5" name="Submit User Test">
+        <classes>
+            <class name="org.dibyajyoti.Tests.submitUserDetails"/>
+        </classes>
+    </test>
+
+    <test thread-count="5" name="Error Validation Test">
+        <classes>
+            <class name="org.dibyajyoti.Tests.errorValidation"/>
+        </classes>
+    </test> 
+</suite>
